@@ -160,7 +160,7 @@ def ingest_stocks(**context):
         df_ticker["date"] = pd.to_datetime(df_ticker["date"])
         all_frames.append(df_ticker)
         print(f"  {ticker}: {len(df_ticker)} rows")
-        time.sleep(15) 
+        time.sleep(15)
     df = pd.concat(all_frames, ignore_index=True)
     df["ingested_at"] = execution_date
 
